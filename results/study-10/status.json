@@ -1,7 +1,7 @@
 {
  "design": "docs/design-study-10-prospective.md",
- "run_date": "2026-11-09",
- "data_to": "2026-11-06",
+ "run_date": "2026-11-16",
+ "data_to": "2026-11-13",
  "A_clearing_deadlines": {
   "D1_cash_clearing": {
    "status": "pending",
@@ -61,8 +61,7 @@
  },
  "C_chain_under_stress": {
   "status": "pending",
-  "onset": null,
-  "verdict": null,
+  "onset": "2026-11-06",
   "reference_april_2025": {
    "onset": "2025-03-10",
    "window": [

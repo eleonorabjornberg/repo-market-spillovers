@@ -1,7 +1,7 @@
 {
  "design": "docs/design-study-18-year-end-2026.md",
- "run_date": "2026-11-09",
- "data_to": "2026-11-06",
+ "run_date": "2026-11-16",
+ "data_to": "2026-11-13",
  "forecasts": {
   "T1": "held",
   "T2": "breached",

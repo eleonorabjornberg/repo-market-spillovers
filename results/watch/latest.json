@@ -1,5 +1,5 @@
 {
- "run_date": "2026-11-09",
+ "run_date": "2026-11-16",
  "month": "2026-10",
  "flags": {
   "F1": false,
@@ -29,8 +29,8 @@
    "2026-09": 46.72
   },
   "ficc_share_mmf_repo": {
-   "month": "2026-09",
-   "value": 39.61
+   "month": "2026-10",
+   "value": 38.78
   },
   "swap_spread_10y_month_min_bp": -48.65,
   "ofr_fsi_month_avg": -1.91,
@@ -42,12 +42,12 @@
  },
  "uncleared_share": {
   "weeks": [
-   "2026-10-07",
-   "2026-10-28"
+   "2026-10-14",
+   "2026-11-04"
   ],
-  "latest": 56.65,
-  "year_earlier": 54.91,
-  "change_pp": 1.74
+  "latest": 56.13,
+  "year_earlier": 54.07,
+  "change_pp": 2.06
  },
  "sources": {
   "TREAST.csv": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TREAST",
