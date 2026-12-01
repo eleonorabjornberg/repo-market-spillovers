@@ -1,19 +1,19 @@
 {
- "run_date": "2026-11-24",
- "month": "2026-10",
+ "run_date": "2026-12-01",
+ "month": "2026-11",
  "flags": {
-  "F1": false,
+  "F1": true,
   "F2": false,
   "F3": false,
   "F4": false,
   "F5": false,
   "F6": false,
   "F7": false,
-  "F8": true
+  "F8": false
  },
  "readings": {
-  "sofr_iorb_month_avg_bp": -0.19,
-  "sofr_iorb_month_max_bp": 5.0,
+  "sofr_iorb_month_avg_bp": 2.28,
+  "sofr_iorb_month_max_bp": 8.0,
   "hf_repo_pct_phmt": {
    "month": "2026-06",
    "value": 12.72
@@ -23,31 +23,31 @@
    "value": 2.96
   },
   "sponsored_revrepo_pct_dvp": {
-   "2026-06": 46.72,
    "2026-07": 46.71,
    "2026-08": 46.09,
-   "2026-09": 46.72
+   "2026-09": 46.72,
+   "2026-10": 47.27
   },
   "ficc_share_mmf_repo": {
    "month": "2026-10",
    "value": 38.78
   },
-  "swap_spread_10y_month_min_bp": -48.65,
-  "ofr_fsi_month_avg": -1.91,
+  "swap_spread_10y_month_min_bp": -42.2,
+  "ofr_fsi_month_avg": -1.4,
   "baa_10y_bp": {
-   "month": "2026-10",
-   "value": 146.1,
-   "percentile": 2.9
+   "month": "2026-11",
+   "value": 154.4,
+   "percentile": 9.4
   }
  },
  "uncleared_share": {
   "weeks": [
-   "2026-10-21",
-   "2026-11-11"
+   "2026-10-28",
+   "2026-11-18"
   ],
-  "latest": 55.55,
-  "year_earlier": 53.1,
-  "change_pp": 2.45
+  "latest": 54.49,
+  "year_earlier": 52.21,
+  "change_pp": 2.28
  },
  "sources": {
   "TREAST.csv": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TREAST",
