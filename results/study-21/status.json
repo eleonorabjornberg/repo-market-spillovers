@@ -1,8 +1,8 @@
 {
  "design": "docs/design-study-21-reserves-to-debt-gauge.md",
- "run_date": "2026-12-08",
- "latest_week": "2026-12-02",
- "latest_gauge_pct": 9.16,
+ "run_date": "2026-12-15",
+ "latest_week": "2026-12-09",
+ "latest_gauge_pct": 9.44,
  "latest_zone": "scarce",
  "recent_months": {
   "2026-07": 9.7,
@@ -10,7 +10,7 @@
   "2026-09": 9.32,
   "2026-10": 9.39,
   "2026-11": 9.33,
-  "2026-12": 9.16
+  "2026-12": 9.3
  },
  "scored_months": [
   {

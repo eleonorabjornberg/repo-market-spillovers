@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-08",
+ "run_date": "2026-12-15",
  "month": "2026-11",
  "flags": {
   "F1": true,
@@ -42,12 +42,12 @@
  },
  "uncleared_share": {
   "weeks": [
-   "2026-11-04",
-   "2026-11-25"
+   "2026-11-11",
+   "2026-12-02"
   ],
-  "latest": 54.08,
-  "year_earlier": 51.88,
-  "change_pp": 2.2
+  "latest": 53.65,
+  "year_earlier": 51.61,
+  "change_pp": 2.04
  },
  "sources": {
   "TREAST.csv": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TREAST",
