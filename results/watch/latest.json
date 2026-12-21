@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-15",
+ "run_date": "2026-12-21",
  "month": "2026-11",
  "flags": {
   "F1": true,
@@ -15,22 +15,22 @@
   "sofr_iorb_month_avg_bp": 2.84,
   "sofr_iorb_month_max_bp": 13.0,
   "hf_repo_pct_phmt": {
-   "month": "2026-06",
-   "value": 12.72
+   "month": "2026-09",
+   "value": 11.91
   },
   "levfund_futures_short_pct_phmt": {
    "month": "2026-11",
    "value": 3.1
   },
   "sponsored_revrepo_pct_dvp": {
-   "2026-07": 46.71,
    "2026-08": 46.09,
    "2026-09": 46.72,
-   "2026-10": 47.27
+   "2026-10": 47.27,
+   "2026-11": 46.08
   },
   "ficc_share_mmf_repo": {
-   "month": "2026-10",
-   "value": 38.78
+   "month": "2026-11",
+   "value": 37.06
   },
   "swap_spread_10y_month_min_bp": -42.2,
   "ofr_fsi_month_avg": -1.414,
@@ -42,12 +42,12 @@
  },
  "uncleared_share": {
   "weeks": [
-   "2026-11-11",
-   "2026-12-02"
+   "2026-11-18",
+   "2026-12-09"
   ],
-  "latest": 53.65,
-  "year_earlier": 51.61,
-  "change_pp": 2.04
+  "latest": 53.57,
+  "year_earlier": 51.7,
+  "change_pp": 1.87
  },
  "sources": {
   "TREAST.csv": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TREAST",

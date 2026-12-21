@@ -1,7 +1,7 @@
 {
  "design": "docs/design-study-10-prospective.md",
- "run_date": "2026-12-15",
- "data_to": "2026-12-11",
+ "run_date": "2026-12-21",
+ "data_to": "2026-12-18",
  "A_clearing_deadlines": {
   "D1_cash_clearing": {
    "status": "pending",
