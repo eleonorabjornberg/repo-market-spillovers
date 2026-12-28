@@ -1,6 +1,6 @@
 # Study 18: year-end 2026, set down in advance
 
-Design: [`docs/design-study-18-year-end-2026.md`](../../docs/design-study-18-year-end-2026.md), committed with the scoring code on 26 October 2026, before the event. This page is rewritten by the weekly watch. Status as of 2026-12-21, data to 2026-12-18.
+Design: [`docs/design-study-18-year-end-2026.md`](../../docs/design-study-18-year-end-2026.md), committed with the scoring code on 26 October 2026, before the event. This page is rewritten by the weekly watch. Status as of 2026-12-28, data to 2026-12-24.
 
 ## In one line
 
